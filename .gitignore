@@ -1,0 +1,18 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+
+# Large outputs
+outputs/models/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# TensorFlow checkpoints
+*.ckpt
+*.index
+*.data*

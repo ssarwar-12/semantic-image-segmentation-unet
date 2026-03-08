@@ -1,0 +1,4 @@
+tensorflow
+tensorflow-datasets
+matplotlib
+importlib-resources
